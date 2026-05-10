@@ -1,0 +1,30 @@
+{
+  "name": "repo-2-mcp",
+  "description": "Repo2MCP monorepo: convert repositories into MCP-compatible tool interfaces.",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-loft/repo-2-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/open-loft/repo-2-mcp/issues"
+  },
+  "homepage": "https://github.com/open-loft/repo-2-mcp#readme",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "check-types": "turbo run check-types"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.4",
+    "turbo": "^2.9.12",
+    "typescript": "5.9.2"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
